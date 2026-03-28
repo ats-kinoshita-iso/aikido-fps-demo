@@ -1,8 +1,15 @@
 # Godot 4 generated files
 .godot/
+.nomedia
+.import/
 
-# Export presets (contains project-specific export paths)
+# Export presets
 export_presets.cfg
+export.cfg
+export_credentials.cfg
+
+# Imported translations
+*.translation
 
 # Mono/C# specific
 .mono/
