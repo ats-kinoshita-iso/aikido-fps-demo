@@ -1,0 +1,14 @@
+# Godot 4 generated files
+.godot/
+
+# Export presets (contains project-specific export paths)
+export_presets.cfg
+
+# Mono/C# specific
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS generated
+.DS_Store
+Thumbs.db

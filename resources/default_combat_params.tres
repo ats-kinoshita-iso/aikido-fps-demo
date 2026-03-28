@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CombatParams" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/combat_params.gd" id="1_combat"]
+
+[resource]
+script = ExtResource("1_combat")
+player_walk_speed = 5.0
+irimi_window = 0.133
+irimi_step_distance = 1.2
+irimi_step_duration = 0.12
+irimi_posture_damage = 45.0
+irimi_stun_duration = 1.2
+tenshin_window = 0.25
+tenshin_step_distance = 1.5
+tenshin_step_duration = 0.18
+tenshin_followup_window = 0.5
+tenshin_bonus_mult = 1.5
+tenkan_turn_angle = 180.0
+tenkan_turn_speed = 0.12
+tenkan_cooldown = 0.4
+kaiten_window = 0.2
+kaiten_posture_damage = 15.0
+kaiten_counter_window = 0.4
+kaiten_penalty_frames = 4
+kaiten_reset_delay = 0.5
+attack_interval = 2.5
+telegraph_duration = 0.5
+enemy_turn_speed = 120.0
+stagger_duration = 2.0
+posture_regen_delay = 3.0
